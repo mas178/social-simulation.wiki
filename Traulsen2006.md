@@ -1,9 +1,7 @@
-```
-Title: Evolution of cooperation by multilevel selection.
-Author: Traulsen, Arne, and Martin A. Nowak.
-Journal: Proceedings of the National Academy of Sciences 103.29 (2006): 10952-10955.
-DOI: https://doi.org/10.1073/pnas.0602530103
-```
+- Title: Evolution of cooperation by multilevel selection.
+- Author: Traulsen, Arne, and Martin A. Nowak.
+- Journal: Proceedings of the National Academy of Sciences 103.29 (2006): 10952-10955.
+- DOI: https://doi.org/10.1073/pnas.0602530103
 
 # 概要
 
