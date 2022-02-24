@@ -1,3 +1,5 @@
+Traulsen, Arne, and Martin A. Nowak. "Evolution of cooperation by multilevel selection." Proceedings of the National Academy of Sciences 103.29 (2006): 10952-10955.
+
 # 概要
 
 マルチレベル選択において協力が進化する条件を示した論文。
