@@ -46,14 +46,14 @@
 - 最初の2つは、頻度に依存したバイアスで、文化的特性の普及率が短い時間スケールで劇的に変化し、時間の経過とともに特性の頻度がロジスティック成長するという文化的拡散のパターンを引き起こす可能性がある。頻度依存的な伝播が起こりやすい文化的特性の例としては、ファッション・トレンド、職業選択、赤ちゃんの名前などが挙げられる。
 - また、威信バイアスと成功バイアスは、集団の中でのある形質の頻度ではなく、その形質を集団の中のどんな人が持っているかによるバイアスである。
 
-# 3. Models of Culture and Human Ecology (文化モデルと人類生態学)
+# [WIP] 3. Models of Culture and Human Ecology (文化モデルと人類生態学)
 ## 3.1. Human Niche Construction.
 ## 3.2. Major Cultural Shifts.
 ## 3.3. Models in Human Behavioral Ecology. (人間行動生態学モデル)
 ## 3.4. Interspecies and Intergroup Dynamics. (種間・グループ間のダイナミクス)
 ## 3.5. Culture and Microbes. (文化と微生物叢)
-# 4. Demography and Cultural Evolution (人口動態と文化進化)
-# 5. Discussion
+# [WIP] 4. Demography and Cultural Evolution (人口動態と文化進化)
+# [WIP] 5. Discussion
 
 
 
