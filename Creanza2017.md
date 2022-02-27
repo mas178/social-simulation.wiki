@@ -71,8 +71,7 @@
 	- このモデルでは、文化的な進化のダイナミクスが明示的に組み込まれており、アフリカの現代人とユーラシアのネアンデルタール人の間の人口規模の違いが、2つの集団間の文化的な複雑さの違いにつながり、アフリカから移動してきた小規模な現代人の集団が、遭遇したネアンデルタール人の大規模な集団を徐々に凌駕することを可能にしたと考えられる。
 	- Gilpin W, Feldman MW, Aoki K (2016) An ecocultural model predicts Neanderthal extinction through competition with modern humans. Proc Natl Acad Sci USA 113:2134–2139.
 	- Skoglund P, et al. (2012) Origins and genetic legacy of Neolithic farmers and hunter-gatherers in Europe. Science 336:466–469.
-- このように、文化的な優位性を持った集団が他の集団に取って代わるというパターンは、人類の歴史の中で繰り返し起こってきたと考えられる。
-- 例えば、新石器時代の狩猟採集から定住農耕への移行や、馬による輸送の普及など。
+- このように、文化的な優位性を持った集団が他の集団に取って代わるというパターンは、人類の歴史の中で繰り返し起こってきたと考えられる。例えば、新石器時代の狩猟採集から定住農耕への移行や、馬による輸送の普及など。
 
 ## 3.5. Culture and Microbes. (文化と微生物叢)
 # [WIP] 4. Demography and Cultural Evolution (人口動態と文化進化)
