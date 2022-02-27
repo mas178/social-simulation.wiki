@@ -67,7 +67,7 @@
 
 ## 3.4. Interspecies and Intergroup Dynamics. (種間・グループ間のダイナミクス)
 - 人類の先史時代の話題の一つに、約4万年前にネアンデルタール人が現生人類に取って代わられたことがある。
-- 最近の研究は、Lotka–Volterra 競争力学に、2種間の文化的差異を組み込んだ生態文化モデルを提案し、現代人とネアンデルタール人の文化的差異が後者の絶滅を促した可能性を示している。
+- 最近の研究は、[ロトカ・ヴォルテラの競争方程式](https://ja.wikipedia.org/wiki/%E3%83%AD%E3%83%88%E3%82%AB%E3%83%BB%E3%83%B4%E3%82%A9%E3%83%AB%E3%83%86%E3%83%A9%E3%81%AE%E7%AB%B6%E4%BA%89%E6%96%B9%E7%A8%8B%E5%BC%8F)に、2種間の文化的差異を組み込んだ生態文化モデルを提案し、現代人とネアンデルタール人の文化的差異が後者の絶滅を促した可能性を示している。
 	- このモデルでは、文化的な進化のダイナミクスが明示的に組み込まれており、アフリカの現代人とユーラシアのネアンデルタール人の間の人口規模の違いが、2つの集団間の文化的な複雑さの違いにつながり、アフリカから移動してきた小規模な現代人の集団が、遭遇したネアンデルタール人の大規模な集団を徐々に凌駕することを可能にしたと考えられる。
 	- Gilpin W, Feldman MW, Aoki K (2016) An ecocultural model predicts Neanderthal extinction through competition with modern humans. Proc Natl Acad Sci USA 113:2134–2139.
 	- Skoglund P, et al. (2012) Origins and genetic legacy of Neolithic farmers and hunter-gatherers in Europe. Science 336:466–469.
