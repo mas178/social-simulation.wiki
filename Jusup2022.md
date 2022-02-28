@@ -26,7 +26,12 @@
 - これを拡張したものに、[Shen2018 (Coevolutionary resolution of the public goods dilemma in interdependent structured populations)](https://iopscience.iop.org/article/10.1209/0295-5075/124/48003/meta?casa_token=_8kczW6CSI4AAAAA:_M7ZOsEYYHGwStiUJ0h8L3S-K3wVSGYHqfzeJFLPEEEUboMeQkLESDuYqO4dfi90_kSWHnOtia69) がある。
 - マルチレイヤー・ネットワーク上での協力の進化に関する、全体的なレビュー論文としては、[Wang2015 (Evolutionary games on multilayer networks: a colloquium)](https://link.springer.com/article/10.1140/epjb/e2015-60270-7) がある。
 
-# [WIP] 5.4. Cooperation in temporal networks
+# 5.4. Cooperation in temporal networks
+- これまでのネットワーク上での協力の進化に関する研究は、静的ネットワークを前提としてきた。これは多くの状況で合理的な近似だが、人間関係は時間的に変化するのも事実だ。
+- これまで、時間的に変化するネットワークは共進化モデルで表現されてきた。共進化とは、協力行動の進化と同時に、別の形質が並行して進化することを言う。例えば、協力行動とネットワーク構造の共進化など。
+- しかし、現実世界におけるネットワークの時間的変化は、もっと偶発的に起こる。この様な前提のもとに、ネットワーク・トポロジーの変化を外生的に与えるモデルもある。
+- Li2020 (Evolution of cooperation on temporal networks) では、進化のダイナミクスとネットワーク構造のダイナミクスの速さの差 (g) と協力行動の進化の関係が明らかになった。すなわち、進化がネットワーク構造の変化と比べて早ければ、協力行動は進化しやすくなる。さらに重要な結果として、テンポラル・ネットワークは集約期間Δtの中間値において最も離反に強いことが示された。しかし、これらの正の効果は、時間性の2つの側面であるgとΔtが不利な場合、人間関係のバースト性によって無効化される可能性がある。
+
 # [WIP] 5.5. Cooperation in networks with higher-order interactions
 # [WIP] 5.6. Empirical facts about human cooperation
 # [WIP] 5.7. Future outlook
