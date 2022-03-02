@@ -5,13 +5,20 @@
 ---
 - 複雑なシステムにしばしば観測される成長と衰退のサイクルを、システムに内在的な原因 (協力行動とネットワーク構造の共進化) によって説明した論文。
 - 成長・衰退サイクル
-	- 社会的、生物学的、経済的ネットワークにおいて、システム全体の成長と衰退のサイクルがしばしば観測される。
-	- これまでこの様なサイクルは、外生的な要因によって説明されてきた。
-	- 当研究では、ネットワークの成長と衰退のサイクルが協力者 (C) と非協力者 (D) の間の相互作用と模倣の結果である可能性を示した。すなわち、Cはつながりの強い繁栄したネットワークの形成を促進し、Dはそのネットワークを分断して繁栄を失わせる。そして、分断されたネットワークは、新たな協力者の侵入によって、つながりの強い繁栄したネットワークへとまた成長していく。
-	- 個人の利益・全体の利益・全体の安定性の3者の関係が何によって決まるのか、複雑なダイナミクスを示せているものの、解析的な答えは出せていない。
+  - 社会的、生物学的、経済的ネットワークにおいて、システム全体の成長と衰退のサイクルがしばしば観測される。
+  - これまでこの様なサイクルは、外生的な要因によって説明されてきた。
+  - 当研究では、ネットワークの成長と衰退のサイクルが協力者 (C) と非協力者 (D) の間の相互作用と模倣の結果である可能性を示した。すなわち、Cはつながりの強い繁栄したネットワークの形成を促進し、Dはそのネットワークを分断して繁栄を失わせる。そして、分断されたネットワークは、新たな協力者の侵入によって、つながりの強い繁栄したネットワークへとまた成長していく。
+  - 個人の利益・全体の利益・全体の安定性の3者の関係が何によって決まるのか、複雑なダイナミクスを示せているものの、解析的な答えは出せていない。
 - 模倣の役割
-	- 社会的ジレンマ状況の中で、相互作用 (ゲーム) と模倣 (学習) が果たす役割についてはよく研究されているが、個人の利益とシステム全体の繁栄や安定性との関係において、模倣が果たす役割についてはよく分かっていない。
-	- 模倣が協力の進化のための強力な一般的メカニズムを構成していることを示した。(稲葉コメント: これまで研究されてきた適応プロセスと、ここで言っている模倣との間の本質的な差異については要検討)
-- 当研究に続く研究
-	- Akçay2018: Collapse and rescue of cooperation in evolving dynamic networks
-	- Gross2019: The rise and fall of cooperation through reputation and group polarization
+  - 社会的ジレンマ状況の中で、相互作用 (ゲーム) と模倣 (学習) が果たす役割についてはよく研究されているが、個人の利益とシステム全体の繁栄や安定性との関係において、模倣が果たす役割についてはよく分かっていない。
+  - 模倣が協力の進化のための強力な一般的メカニズムを構成していることを示した。(稲葉コメント: これまで研究されてきた適応プロセスと、ここで言っている模倣との間の本質的な差異については要検討)
+- 成長・衰退サイクルを外生的要因によって説明した研究
+  - [Albert, Réka, Hawoong Jeong, and Albert-László Barabási. "Error and attack tolerance of complex networks." nature 406.6794 (2000): 378-382.](https://www.nature.com/articles/35019019)
+  - [Billio, Monica, et al. "Measuring systemic risk in the finance and insurance sectors." (2010).](https://dspace.mit.edu/handle/1721.1/66679)
+  - [Haldane, A.G., 2009b. Rethinking the financial network. In: Speech Delivered at the Financial Student Association, Amsterdam.](https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.367.5871&rep=rep1&type=pdf)
+  - [Montoya, José M., Stuart L. Pimm, and Ricard V. Solé. "Ecological networks and their fragility." Nature 442.7100 (2006): 259-264.](https://www.nature.com/articles/nature04927)
+  - [Paperin, Greg, David G. Green, and Suzanne Sadedin. "Dual-phase evolution in complex adaptive systems." Journal of the Royal Society Interface 8.58 (2011): 609-629.](https://royalsocietypublishing.org/doi/full/10.1098/rsif.2010.0719)
+  - [Scheffer, Marten, et al. "Early-warning signals for critical transitions." Nature 461.7260 (2009): 53-59.](https://www.nature.com/articles/nature08227)
+- 当研究に続き、成長・衰退サイクルを内生的要因によって説明した研究
+  - [Akçay, Erol. "Collapse and rescue of cooperation in evolving dynamic networks." Nature communications 9.1 (2018): 1-9.](https://www.nature.com/articles/s41467-018-05130-7)
+  - [Gross, Jörg, and Carsten KW De Dreu. "The rise and fall of cooperation through reputation and group polarization." Nature communications 10.1 (2019): 1-10.](https://www.nature.com/articles/s41467-019-08727-8)
