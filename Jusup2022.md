@@ -13,7 +13,18 @@
 - このマトリクスによって、囚人のジレンマ・スタグハントゲーム・スノードリフトゲーム・ジレンマの不在を表現することができる。
 - そして、このマトリクスは Dg, Dr の2つの変数だけで表現することもできる。つまり、(1 / -Dr / 1 + Dg / 0)。
 
-# [WIP] 5.2. Cooperation in networks with pairwise interactions
+# 5.2. Cooperation in networks with pairwise interactions
+- ネットワークゲームにおける更新アルゴリズムはいくつか提案されている。
+	- 生殖: 各タイムステップでランダムに選ばれたプレイヤーが死に、その後に隣接する子孫たちが、その適応度に応じて空いた場所を奪い合う。
+	- 誕生-死亡: 各タイプステップで適応度に応じて繁殖を行うプレイヤーが選択され、その後にランダムに選ばれたプレイヤーが死ぬ。
+	- 模倣: 各タイムステップでランダムに選ばれたプレイヤーが、隣人と適応度を比較して、その差に応じて現在の戦略を維持するか隣人の戦略を模倣するかを決定する。
+- ネットワークゲームでは、協力者がクラスターを形成することによって、協力行動が全体に広がるという発見 ([Santos2005: Scale-free networks provide a unifying framework for the emergence of cooperation](https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.95.098104)) は多くの注目を集めたが、その後、理論モデルの仮定に対する頑強性に欠けることが分かった([Szolnoki2008: Towards effective payoffs in the Prisoner’s Dilemma game on scale-free networks](https://www.sciencedirect.com/science/article/pii/S0378437107012198?casa_token=fNR6wbjXbcQAAAAA:7Fo8SB2f6mXH7Wq2D-UGRS-0Jsv431jpWZkKXWCeVuyh7UPFlfP8BvnH5shAEhxa674SwuoM1Qxw), [Yamauchi2010:What controls network reciprocity in the Prisoner's Dilemma game?](https://www.sciencedirect.com/science/article/pii/S0303264710001255?casa_token=yww83r06XV0AAAAA:gmjFrT9t4M4K-FhxUv4KOYd1nKH4fiz9F7y7Kn3G-YjI-ZfR7Sv7vNzkXgqz_ml8SqfY9OUi-jUK))。
+- その後、ネットワーク上の進化ゲームの研究は更に活発になり、様々なネットワークにおける協力の進化を説明する一般的なルールが模索されるようになった。その代表的な研究である [Ohtsuki2006: A simple rule for the evolution of cooperation on graphs and social networks](https://www.nature.com/articles/nature04605) では、b / c > k という協力が進化する条件が示された。但し、k はネットワークの平均次数。
+- また、この研究では「弱い選択」についても言及されている。「弱い選択」とは、多くの異なる要因がプレイヤーの全体的な適応度に影響を与え、モデルにおけるゲームのペイオフは多くの要因の中の一つの要因に過ぎないという考え方を指す。
+- b / c > k という単純な法則は、ハミルトン則 (b/c > 1/r : r は個体間の遺伝的近縁度係数) によく似ているが、[Nowak2010: Evolutionary dynamics in structured populations](https://royalsocietypublishing.org/doi/full/10.1098/rstb.2009.0215) で両者は基本的に異なることが論じられている。
+- [Nowak2017: Evolutionary dynamics on any population structure](https://www.nature.com/articles/nature21723?sf67591313=1) は、前述の研究を発展させ、「弱い選択」のもとであらゆるネットワークにおける協力の進化に関する一般的な条件を示した。
+- このモデルの拡張として、ノードではなくリンクに着目して戦略を決定するモデルや、協力と非協力の2値モデルではなく、じゃんけんの様な循環的優位性を持つ3つの戦略を導入するモデルも提案されている。
+
 # 5.3. Cooperation in multilayer networks
 - 多くの複雑なシステムは、「ネットワークのネットワーク」として見ることができる。
   - 生物は、細胞内スケールの遺伝子制御ネットワーク、細胞内スケールの神経細胞ネットワーク、細胞集合体スケールの血管ネットワークから構成されている。
