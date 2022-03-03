@@ -20,5 +20,5 @@
   - [Paperin, Greg, David G. Green, and Suzanne Sadedin. "Dual-phase evolution in complex adaptive systems." Journal of the Royal Society Interface 8.58 (2011): 609-629.](https://royalsocietypublishing.org/doi/full/10.1098/rsif.2010.0719)
   - [Scheffer, Marten, et al. "Early-warning signals for critical transitions." Nature 461.7260 (2009): 53-59.](https://www.nature.com/articles/nature08227)
 - 当研究に続き、成長・衰退サイクルを内生的要因によって説明した研究
-  - [Akçay, Erol. "Collapse and rescue of cooperation in evolving dynamic networks." Nature communications 9.1 (2018): 1-9.](https://www.nature.com/articles/s41467-018-05130-7)
+  - [Akçay, Erol. "Collapse and rescue of cooperation in evolving dynamic networks." Nature communications 9.1 (2018): 1-9.](https://github.com/mas178/social-simulation/wiki/Ak%C3%A7ay2018)
   - [Gross, Jörg, and Carsten KW De Dreu. "The rise and fall of cooperation through reputation and group polarization." Nature communications 10.1 (2019): 1-10.](https://www.nature.com/articles/s41467-019-08727-8)
