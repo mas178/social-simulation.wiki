@@ -51,7 +51,11 @@
 - しかし、現実世界におけるネットワークの時間的変化は、もっと偶発的に起こる。この様な前提のもとに、ネットワーク・トポロジーの変化を外生的に与えるモデルもある。
 - [Li2020: Evolution of cooperation on temporal networks](https://www.nature.com/articles/s41467-020-16088-w) では、進化のダイナミクスとネットワーク構造のダイナミクスの速さの差 (g) と協力行動の進化の関係が明らかになった。すなわち、進化がネットワーク構造の変化と比べて早ければ、協力行動は進化しやすくなる。さらに重要な結果として、テンポラル・ネットワークは集約期間Δtの中間値において最も離反に強いことが示された。しかし、これらの正の効果は、時間性の2つの側面であるgとΔtが不利な場合、人間関係のバースト性によって無効化される可能性がある。
 
-# [WIP] 5.5. Cooperation in networks with higher-order interactions
+# 5.5. Cooperation in networks with higher-order interactions
+- ハイパーグラフ上での協力の進化に関する研究は最近まで未解決のままだった。通常のペアワイズリンクによるネットワーク上での公共財ゲームで、部分的に検討はされていたものの、明示的にハイパーグラフ上の協力の進化を取り扱ったのは [Alvarez-Rodriguez2021: Evolutionary dynamics of higher-order interactions in social networks](https://www.nature.com/articles/s41562-020-01024-1) が初めてと言ってよいだろう。
+- ハイパーグラフは、各個人が複数のグループに属する可能性がある状況において、個人のグループにおける協調性を研究するための理想的な設定である。
+- ハイパーグラフ自体に関する説明は [Battiston2020: Networks beyond pairwise interactions: structure and dynamics](https://www.sciencedirect.com/science/article/pii/S0370157320302489) が参考になる。
+
 # 5.6. Empirical facts about human cooperation
 - 協力の進化に関する研究、特にモデリングに基づく研究は、過去20年間に急増している。にもかかわらず、(一般的な生物間、特に人間の間で) 協力が進化するのかについての最終的な言葉はまだ発せられない。なぜだろう？(あまり明確に書いていないが、要するに) 以下の様な理由で、実証実験が理論モデル開発の舵取りに失敗しているから。
 - モデル研究は様々な仮定を伴う。空間構造、ゲームルール、適応ルールなど。文脈的に似たような設定であっても、これらの仮定を変えれば大きく異る結論が出る。
